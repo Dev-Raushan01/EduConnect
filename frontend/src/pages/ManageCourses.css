@@ -1,0 +1,148 @@
+
+.manage-courses {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f6fc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.manage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.manage-header h1 {
+  color: #18223b;
+  font-size: 28px;
+  margin: 0;
+}
+
+.manage-header p {
+  color: #788198;
+  margin-top: 8px;
+}
+
+.course-form {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(30, 40, 80, 0.05);
+  margin-bottom: 35px;
+}
+
+.course-form h2,
+.course-list h2 {
+  color: #18223b;
+  margin-top: 0;
+}
+
+.course-form input,
+.course-form textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #e1e4ef;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+}
+
+.course-form input:focus,
+.course-form textarea:focus {
+  border-color: #5546e8;
+  box-shadow: 0 0 0 3px rgba(85, 70, 232, 0.1);
+}
+
+.course-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.course-btn {
+  background: #5546e8;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.course-btn:hover {
+  background: #4032c8;
+}
+
+.cancel-btn {
+  background: #e9eaf2;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #d9dbe6;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.course-item {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  border: 1px solid #edf0f7;
+  box-shadow: 0 5px 20px rgba(30, 40, 80, 0.04);
+}
+
+.course-item h3 {
+  color: #18223b;
+  margin-top: 0;
+}
+
+.course-item p {
+  color: #69738b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.course-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 9px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn {
+  background: #eeecff;
+  color: #5546e8;
+}
+
+.delete-btn {
+  background: #ffeaea;
+  color: #dc3545;
+}
+
+@media (max-width: 600px) {
+  .manage-courses {
+    padding: 18px;
+  }
+
+  .manage-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

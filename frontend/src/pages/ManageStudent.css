@@ -1,0 +1,107 @@
+
+.manage-students {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f6fc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.students-header {
+  margin-bottom: 30px;
+}
+
+.students-header h1 {
+  color: #18223b;
+  font-size: 28px;
+  margin: 0;
+}
+
+.students-header p {
+  color: #788198;
+  margin-top: 8px;
+}
+
+.students-summary {
+  background: white;
+  padding: 22px 25px;
+  border-radius: 14px;
+  display: inline-block;
+  min-width: 180px;
+  margin-bottom: 25px;
+  border: 1px solid #edf0f7;
+  box-shadow: 0 5px 20px rgba(30, 40, 80, 0.05);
+}
+
+.students-summary h3 {
+  color: #69738b;
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.students-summary h2 {
+  color: #5546e8;
+  font-size: 30px;
+  margin: 0;
+}
+
+.students-table-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  overflow-x: auto;
+  border: 1px solid #edf0f7;
+  box-shadow: 0 5px 20px rgba(30, 40, 80, 0.05);
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.students-table th {
+  background: #5546e8;
+  color: white;
+  padding: 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.students-table td {
+  padding: 16px;
+  color: #536078;
+  border-bottom: 1px solid #edf0f7;
+  font-size: 14px;
+}
+
+.students-table tr:hover td {
+  background: #f8f7ff;
+}
+
+.student-role {
+  background: #eeecff;
+  color: #5546e8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.no-students {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  color: #788198;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .manage-students {
+    padding: 18px;
+  }
+
+  .students-table-container {
+    padding: 10px;
+  }
+}
